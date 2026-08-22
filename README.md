@@ -200,7 +200,7 @@ Based on the comprehensive data analysis above, I propose three data-backed hypo
 
 **Implication:** The Mega Bundle's current buyers are highly motivated "whales" who actively hunt for it. There is a massive untapped pool of mid-tier players ($5–20 lifetime spend, 197 users) who would likely purchase if exposed to it during their peak spending window.
 
-### Hypothesis 2: "Cheap First Impressions Kill LTV"
+### Hypothesis 2: "Cheap First Impressions Kill LTV (Life Time Value)"
 > **The store's front-page emphasis on low-price cosmetics ($0.99–$2.99) creates a low-ceiling first impression that suppresses long-term monetization.**
 
 **Evidence:**
