@@ -322,3 +322,40 @@ The A/B test directly distinguishes between these two explanations.
 | `generate_charts.py` | Chart generation script |
 | `charts/` | Directory with 6 data visualizations |
 | `hitwicket_store_purchases - Sheet 1.csv` | Original dataset |
+
+---
+
+## 🛠️ How to Run the Code Locally
+
+If you'd like to clone this repository and run the analysis yourself, follow these steps:
+
+### Prerequisites
+Make sure you have Python 3.9+ installed. The project relies on the following Python libraries:
+* `pandas`
+* `matplotlib`
+* `seaborn`
+
+### Setup Instructions
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Ojaswi-Gupta/hit_wicket_assessment.git
+   cd hit_wicket_assessment
+   ```
+
+2. **Install the required dependencies:**
+   ```bash
+   pip install pandas matplotlib seaborn
+   ```
+
+3. **Run the Data Analysis Script:**
+   This will process the CSV and print the formatted metric reports to your terminal.
+   ```bash
+   python analysis_complete.py
+   ```
+
+4. **Generate the Charts:**
+   This will recreate all 6 data visualizations and save them in the `charts/` directory.
+   ```bash
+   python generate_charts.py
+   ```
