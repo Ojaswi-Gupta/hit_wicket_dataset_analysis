@@ -1,6 +1,6 @@
 #!/usr/bin/env python3.11
 """
-Generate professional visualizations for Hitwicket Data Analyst Challenge.
+Generate data visualizations for Hitwicket In-App Store Monetization & Retention Analysis.
 """
 import matplotlib
 matplotlib.use('Agg')

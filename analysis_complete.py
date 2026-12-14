@@ -2,8 +2,8 @@
 """
 Hitwicket Store Purchase Data — Complete Analysis Script
 ========================================================
-This script performs a comprehensive analysis of the Hitwicket store
-purchase data for the Data Analyst Intern challenge.
+This script performs a comprehensive monetization, cohort, retention, and
+cross-sell analysis of Hitwicket in-app store purchase data.
 
 Author: Ojaswi Gupta
 """
@@ -336,8 +336,8 @@ def main():
     category_analysis(rows)
 
     print("=" * 65)
-    print("  Analysis complete. See Hitwicket_Data_Project.md for the")
-    print("  full write-up with hypotheses and recommendations.")
+    print("  Analysis complete. See README.md for the full")
+    print("  analytical report, methodology, and architecture.")
     print("=" * 65)
 
 
